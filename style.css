@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f1026, #14163c);
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 80px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #3b82f6;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    font-size: 14px;
+   
+}
+
+.join-btn {
+    background: transparent;
+    border: 1px solid #6b7280;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+}
+
+.hero-left {
+    width: 50%;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.hero-left span {
+    color: #3b82f6;
+}
+
+.hero-left p {
+    margin: 25px 0;
+    color: #cbd5f5;
+    font-size: 14px;
+    max-width: 420px;
+}
+
+.start-btn {
+    background: #3b82f6;
+    border: none;
+    padding: 14px 26px;
+    border-radius: 25px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Hero Right */
+.hero-right {
+    position: relative;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-right img {
+    width: 550px;
+    position: relative;
+    z-index: 2;
+
+}
+
+.circle {
+    width: 360px;
+    height: 360px;
+    background: #3b82f6;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 1;
+}
+
+/* Budget Section */
+.budget {
+    text-align: center;
+    padding: 80px 0 40px;
+}
+
+.budget h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.budget p {
+    color: #cbd5f5;
+    font-size: 14px;
+}
